@@ -1,4 +1,4 @@
-****# INTRODUCTION TO TEAM MEMBERS
+****#1. INTRODUCTION TO TEAM MEMBERS
 ## Group Number : 09
 ## Mentor Name : Niranjan Muchandi
 ## Project Name : Automatic Filling Machine
