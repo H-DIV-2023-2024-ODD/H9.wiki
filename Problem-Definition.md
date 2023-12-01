@@ -38,7 +38,7 @@ Table 4 : Identified Constraints
 |S1.no|Constraints|
 |----|----|
 |01|Machine should fill 3 containers per minute |
-|02|Machine should have dimensions 6ft x 6ft x 6ft|
+|02|Machine should have dimensions 3ft x 3ft x 3ft|
 |03|Machine cost should be upto Rs 5000/-|
 
 ## Problem definition 1.2:-
